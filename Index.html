@@ -1,0 +1,2208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelwo</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <header class="header header-1 w-100">
+            <div class="container-fluid custom-container">
+                <button class="navbar-toggler sidebar-toggle" type="button" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand" href="#">
+                    <img src="imgs/jewelry-4-logo.webp" alt="Brand-logo">
+                </a>
+                <div class="header-icons">
+                    <a href="#" class="icon-search-mobile"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="icon-user"><i class="fa-regular fa-user"></i></a>
+                    <a href="wishlist.html" class="icon-wishlist"><i class="fa-regular fa-heart"></i> <span>(0)</span></a>
+                    <a href="add-to-cart.html" class="icon-cart"><i class="fa-solid fa-bag-shopping"></i> <span>(0)</span></a>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                    <span class="header-offer">
+                        <p>Free UK standard delivery on all orders.</p>
+                    </span>
+
+                    <form class="header-search" role="search" id="searchform">
+                        <input id="searchInput" class="form-control" type="search" placeholder="Search product..." aria-label="Search" />
+                        <button type="submit"><i class="fa-brands fa-sistrix"></i></button>
+                    </form>
+                </div>
+            </div>
+        </header>
+    </nav>
+    <header class="header header-2">
+        <nav class="navbar navbar-expand-lg p-0">
+            <div class="container-fluid custom-container">
+                <a class="contect" href="#"><i class="fa-solid fa-headset"></i>(220) 123 456 7890</a>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <div class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown mega-dropdown center-block-box">
+                            <a class="nav-link" href="#" role="button">
+                                HOME <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu mega-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/home6.webp" alt="06 Classic Jewelry">
+                                        <span>06 Classic Jewelry</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/demo-menu-banner-1.webp" alt="01 unique Jewelry">
+                                        <span>01 unique Jewelry</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/demo-menu-banner-2.webp" alt="02 Modern Jewelry">
+                                        <span>02 Modern Jewelry</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/demo-menu-banner-3.webp" alt="03 Traditional Jewelry">
+                                        <span>03 Traditional Jewelry</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/demo-menu-banner-4.webp" alt="04 Luxury Jewelry">
+                                        <span>04 Luxury Jewelry</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <img src="imgs/demo-menu-banner-5.webp" alt="05 Elegant Jewelry">
+                                        <span>05 Elegant Jewelry</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown mega-dropdown">
+                            <a class="nav-link" href="Filtering.html" role="button">
+                                SHOP <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu shop-mega-menu">
+                                <div class="mega-menu-container">
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Earrings</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Bucket shoes</a></li>
+                                            <li><a href="#">Iamond rashmi ring</a></li>
+                                            <li><a href="#">Floral gold bangle</a></li>
+                                            <li><a href="#">Glitter diamond ring</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Necklace</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Rose gold rings</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Bucket shoes</a></li>
+                                            <li><a href="#">Color print sandal</a></li>
+                                            <li><a href="#">Floral gold bangle</a></li>
+                                            <li><a href="#">Simple Pearl earrings</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Rings</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Dark sunglasses</a></li>
+                                            <li><a href="#">Half sleev tshirt</a></li>
+                                            <li><a href="#">Formal shirt</a></li>
+                                            <li><a href="#">Gold nose pin</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Bracelets</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Formal shoes</a></li>
+                                            <li><a href="#">Formal shirt</a></li>
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column mega-menu-image">
+                                        <a href="#">
+                                            <img src="imgs/jewelry-4-menu-banner.webp" alt="Flat 30% Off">
+                                        </a>
+                                    </div>
+                                </div>
+                            </ul>
+
+                        </li>
+                        <li class="nav-item dropdown mega-dropdown">
+                            <a class="nav-link" href="#" role="button">
+                                PRODUCTS <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu products-mega-menu">
+                                <div class="mega-menu-container">
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Earrings</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Bucket shoes</a></li>
+                                            <li><a href="#">Iamond rashmi ring</a></li>
+                                            <li><a href="#">Floral gold bangle</a></li>
+                                            <li><a href="#">Glitter diamond ring</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Bracelets</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Formal shoes</a></li>
+                                            <li><a href="#">Formal shirt</a></li>
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Necklace</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Rose gold rings</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Bucket shoes</a></li>
+                                            <li><a href="#">Color print sandal</a></li>
+                                            <li><a href="#">Floral gold bangle</a></li>
+                                            <li><a href="#">Simple Pearl earrings</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h3 class="menu-title">Rings</h3>
+                                        <ul class="menu-list">
+                                            <li><a href="#">Blue heavy t-shirt</a></li>
+                                            <li><a href="#">Brown sunglasses</a></li>
+                                            <li><a href="#">Dark sunglasses</a></li>
+                                            <li><a href="#">Half sleev tshirt</a></li>
+                                            <li><a href="#">Formal shirt</a></li>
+                                            <li><a href="#">Gold nose pin</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column products-collection">
+                                        <div class="collection-header">
+                                            <h3 class="menu-title">Popular collection</h3>
+                                            <div class="collection-arrows">
+                                                <i class="fa-solid fa-arrow-left collection-prev"></i>
+                                                <i class="fa-solid fa-arrow-right collection-next"></i>
+                                            </div>
+                                        </div>
+                                        <div class="swiper collection-swiper">
+                                            <div class="swiper-wrapper collection-products">
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">45%</div>
+                                                    <img src="imgs/jewelry-pro-56.webp" alt="Product 1">
+                                                    <p class="price">Rs. 22.00 <span>Rs. 40.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <img src="imgs/jewelry-pro-11.webp" alt="Product 2">
+                                                    <p class="price">Rs. 22.00</p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">25%</div>
+                                                    <img src="imgs/jewelry-pro-6.webp" alt="Product 3">
+                                                    <p class="price">Rs. 15.00 <span>Rs. 20.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">13%</div>
+                                                    <img src="imgs/jewelry-pro-1.webp" alt="Product 4">
+                                                    <p class="price">Rs. 26.00 <span>Rs. 30.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <img src="imgs/jewelry-pro-31.webp" alt="Product 5">
+                                                    <p class="price">Rs. 28.00</p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">20%</div>
+                                                    <img src="imgs/jewelry-pro-16.webp" alt="Product 6">
+                                                    <p class="price">Rs. 28.00 <span>Rs. 35.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">56%</div>
+                                                    <img src="imgs/jewelry-pro-41.webp" alt="Product 7">
+                                                    <p class="price">Rs. 17.00 <span>Rs. 39.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <img src="imgs/jewelry-pro-26.webp" alt="Product 8">
+                                                    <p class="price">Rs. 10.00</p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">56%</div>
+                                                    <img src="imgs/jewelry-pro-51.webp" alt="Product 9">
+                                                    <p class="price">Rs. 18.00 <span>Rs. 50.00</span></p>
+                                                </div>
+                                                <div class="swiper-slide collection-item">
+                                                    <div class="item-badge">66%</div>
+                                                    <img src="imgs/jewelry-pro-46.webp" alt="Product 10">
+                                                    <p class="price">Rs. 15.00 <span>Rs. 44.00</span></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown mega-dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button">
+                                BLOG
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" role="button">
+                                PAGES <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item" href="#">About us <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">About us</a></li>
+                                        <li><a class="dropdown-item" href="#">About us 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item" href="#">Contact <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Contact us</a></li>
+                                        <li><a class="dropdown-item" href="#">Contact us 2</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Faq's</a></li>
+                                <li><a class="dropdown-item" href="#">Privacy policy</a></li>
+                                <li><a class="dropdown-item" href="#">Refund policy</a></li>
+                                <li><a class="dropdown-item" href="#">Store location</a></li>
+                                <li><a class="dropdown-item" href="#">Shipping & return</a></li>
+                                <li><a class="dropdown-item" href="#">Terms & condition</a></li>
+                            </ul>
+                        </li>
+                    </div>
+                </div>
+                <div class="header-text right-block-box">
+                    <span class="icon">
+                        <i class="fa-regular fa-house"></i>
+                        <p>FREE TRY AT HOME</p>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Mobile Bottom Nav Bar -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav">
+        <a href="#" class="bottom-nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#" class="bottom-nav-item" id="bottomNavSearch">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Search</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-solid fa-shop"></i>
+            <span>Shop</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-regular fa-heart"></i>
+            <span class="bottom-nav-badge">Wishlist</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+    <!-- Mobile Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Mobile Slide-in Sidebar -->
+    <div class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+            <h3>MENU</h3>
+            <button class="sidebar-close" id="sidebarClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-item has-submenu">
+                <div class="sidebar-item-header">
+                    <a href="#">Home</a>
+                    <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <ul class="sidebar-submenu">
+                    <li class="sidebar-item"><a href="#">06 Classic Jewelry</a></li>
+                    <li class="sidebar-item"><a href="#">01 unique Jewelry</a></li>
+                    <li class="sidebar-item"><a href="#">02 Modern Jewelry</a></li>
+                    <li class="sidebar-item"><a href="#">03 Traditional Jewelry</a></li>
+                    <li class="sidebar-item"><a href="#">04 Luxury Jewelry</a></li>
+                    <li class="sidebar-item"><a href="#">05 Elegant Jewelry</a></li>
+                </ul>
+            </li>
+            <li class="sidebar-item has-submenu">
+                <div class="sidebar-item-header">
+                    <a href="#">Shop</a>
+                    <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <ul class="sidebar-submenu">
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Earrings</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Bucket shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Iamond rashmi ring</a></li>
+                            <li class="sidebar-item"><a href="#">Floral gold bangle</a></li>
+                            <li class="sidebar-item"><a href="#">Glitter diamond ring</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Necklace</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Rose gold rings</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Bucket shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Color print sandal</a></li>
+                            <li class="sidebar-item"><a href="#">Floral gold bangle</a></li>
+                            <li class="sidebar-item"><a href="#">Simple Pearl earrings</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Rings</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Dark sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Half sleev tshirt</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Gold nose pin</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Bracelets</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="sidebar-item has-submenu">
+                <div class="sidebar-item-header">
+                    <a href="#">Products</a>
+                    <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <ul class="sidebar-submenu">
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Earrings</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Bucket shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Iamond rashmi ring</a></li>
+                            <li class="sidebar-item"><a href="#">Floral gold bangle</a></li>
+                            <li class="sidebar-item"><a href="#">Glitter diamond ring</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Bracelets</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Necklace</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Rose gold rings</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Bucket shoes</a></li>
+                            <li class="sidebar-item"><a href="#">Color print sandal</a></li>
+                            <li class="sidebar-item"><a href="#">Floral gold bangle</a></li>
+                            <li class="sidebar-item"><a href="#">Simple Pearl earrings</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-item has-submenu">
+                        <div class="sidebar-item-header">
+                            <a href="#">Rings</a>
+                            <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <ul class="sidebar-submenu">
+                            <li class="sidebar-item"><a href="#">Blue heavy t-shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Brown sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Dark sunglasses</a></li>
+                            <li class="sidebar-item"><a href="#">Half sleev tshirt</a></li>
+                            <li class="sidebar-item"><a href="#">Formal shirt</a></li>
+                            <li class="sidebar-item"><a href="#">Gold nose pin</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="sidebar-item">
+                <a href="#">Blog</a>
+            </li>
+            <li class="sidebar-item has-submenu">
+                <div class="sidebar-item-header">
+                    <a href="#">Pages</a>
+                    <button class="submenu-toggle"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <ul class="sidebar-submenu">
+                    <li class="sidebar-item"><a href="#">About us</a></li>
+                    <li class="sidebar-item"><a href="#">Contact</a></li>
+                    <li class="sidebar-item"><a href="#">Faq's</a></li>
+                    <li class="sidebar-item"><a href="#">Privacy policy</a></li>
+                    <li class="sidebar-item"><a href="#">Refund policy</a></li>
+                    <li class="sidebar-item"><a href="#">Store location</a></li>
+                    <li class="sidebar-item"><a href="#">Shipping & return</a></li>
+                    <li class="sidebar-item"><a href="#">Terms & condition</a></li>
+                </ul>
+            </li>
+            <li class="sidebar-item has-submenu">
+                <div class="sidebar-item-header">
+                    <a href="#">INR ₹</a>
+                    <button class="submenu-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+
+    <div class="swiper mySwiper hero-slider">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img class="bg-img" src="imgs/jewelry-4-slider-1.webp" alt="jewelry-4-slider-1">
+                <div class="slide-content-wrapper">
+                    <div class="swiper-content">
+                        <img src="imgs/jewelry-4-slider-label.webp" alt="label">
+                    </div>
+                    <h2 class="swiper-text">Jewelry is<br>our passion</h2>
+                    <div class="swiper-button">
+                        <button class="theme-btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img class="bg-img" src="imgs/jewelry-4-slider-2.webp" alt="jewelry-4-slider-2">
+                <div class="slide-content-wrapper">
+                    <div class="swiper-content">
+                        <img src="imgs/jewelry-4-slider-label.webp" alt="label">
+                    </div>
+                    <h2 class="swiper-text">Jewelry<br>made with<br>love</h2>
+                    <div class="swiper-button">
+                        <button class="theme-btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img class="bg-img" src="imgs/jewelry-4-slider-3.webp" alt="jewelry-4-slider-3">
+                <div class="slide-content-wrapper">
+                    <div class="swiper-content">
+                        <img src="imgs/jewelry-4-slider-label.webp" alt="label">
+                    </div>
+                    <h2 class="swiper-text">Elegance is<br>our<br>obsession</h2>
+                    <div class="swiper-button">
+                        <button class="theme-btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="swiper-button-next custom-arrow"></div>
+        <div class="swiper-button-prev custom-arrow"></div>
+    </div>
+    <section class="offer-section">
+        <div class="container">
+            <div class="main-offer">
+                <span class="maintext"> Diamonds for every excuse 1500+ designs under </span>
+                <span class="box2 blinking"> $200 </span>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner-grid">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <ul class="banner-wrap">
+                        <li class="banner-wrapper first-ban">
+                            <div class="banner-content">
+                                <img src="imgs/jewelry-4-banner-1.webp" alt="label">
+                            </div>
+                            <div class="banner-info">
+                                <h4 class="banner-dis">GET A 30% DISCOUNT</h4>
+                                <h2 class="banner-text">Exquisite<br>Collection</h2>
+                                <div class="banner-button">
+                                    <button class="theme-btn">SHOP NOW</button>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="banner-wrapper second-ban">
+                            <div class="banner-content">
+                                <img src="imgs/jewelry-4-banner-2.webp" alt="label">
+                            </div>
+                            <div class="banner-info">
+                                <h4 class="banner-dis">20% OFF ON WESTAGE</h4>
+                                <h2 class="banner-text">Diamond<br>Necklace</h2>
+                                <div class="banner-button">
+                                    <button class="theme-btn">SHOP NOW</button>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular-category py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Popular category</h2>
+            </div>
+
+            <div class="swiper categorySwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="cat-card">
+                            <img
+                                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-cate-1.jpg?v=1742619384&width=860">
+                            <div class="cat-info">
+                                <p class="cat-items">12 + ITEMS</p>
+                                <h3 class="cat-name">Rings</h3>
+                                <a href="https://jelwo.myshopify.com/collections/frontpage" class="cat-shop">SHOP
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="cat-card">
+                            <img
+                                src="	https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-cate-2.jpg?v=1742619383&width=860">
+                            <div class="cat-info">
+                                <p class="cat-items">10 + ITEMS</p>
+                                <h3 class="cat-name">Earrings</h3>
+                                <a href="https://jelwo.myshopify.com/collections/earrings" class="cat-shop">SHOP NOW</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="cat-card">
+                            <img
+                                src="	https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-cate-3.jpg?v=1742619384&width=860">
+                            <div class="cat-info">
+                                <p class="cat-items">12 + ITEMS</p>
+                                <h3 class="cat-name">Bracelets</h3>
+                                <a href="https://jelwo.myshopify.com/collections/bracelets" class="cat-shop">SHOP
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="cat-card">
+                            <img
+                                src="	https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-cate-4.jpg?v=1742620620&width=860">
+                            <div class="cat-info">
+                                <p class="cat-items">12 + ITEMS</p>
+                                <h3 class="cat-name">Necklace</h3>
+                                <a href="https://jelwo.myshopify.com/collections/necklace" class="cat-shop">SHOP NOW</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="cat-card">
+                            <img
+                                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-cate-5.jpg?v=1742620620&width=860">
+                            <div class="cat-info">
+                                <p class="cat-items">12 + ITEMS</p>
+                                <h3 class="cat-name">Pendants</h3>
+                                <a href="https://jelwo.myshopify.com/collections/pendants" class="cat-shop">SHOP NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="info-section">
+        <div class="info-banner">
+            <div class="info-banner1">
+                <i class="fa-regular fa-truck"></i>
+                <div class="info-content">
+                    <div class="heading">Free Shipping</div>
+                    <div class="text">Free shipping on all orders</div>
+                </div>
+            </div>
+            <div class="info-banner2">
+                <i class="fa-regular fa-headphones"></i>
+                <div class="info-content">
+                    <div class="heading">Qualiy support</div>
+                    <div class="text">Contect any time</div>
+                </div>
+            </div>
+            <div class="info-banner3">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <div class="info-content">
+                    <div class="heading">Money return</div>
+                    <div class="text">30 day for free return</div>
+                </div>
+            </div>
+            <div class="info-banner4">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div class="info-content">
+                    <div class="heading">Secured payment</div>
+                    <div class="text">Payment cards accepted</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="new-jewelry py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">New Jewelry</h2>
+            </div>
+
+            <div class="swiper mySwiper3">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="discount-badge">25%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-6.jpg?v=1742442751&width=352"
+                                    alt="Pearl earrings">
+                                <div class="new-jewelry-timer" data-date="May 20, 2026 23:59:59">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Simple Pearl earrings</h4>
+                                <p class="price">From Rs. 15.00 <span class="old-price">Rs. 20.00</span></p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Brown</option>
+                                            <option>Silver</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="discount-badge">45%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-56.jpg?v=1742445682&width=352"
+                                    alt="Diamond ring">
+                                <div class="new-jewelry-timer" data-date="June 15, 2026 12:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Chic diamond ring</h4>
+                                <p class="price">From Rs. 22.00 <span class="old-price">Rs. 40.00</span></p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>28</option>
+                                            <option>29</option>
+                                            <option>30</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="discount-badge">64%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-51.jpg?v=1742445540&width=352"
+                                    alt="Jhumkhas">
+                                <div class="new-jewelry-timer" data-date="July 10, 2026 18:30:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Gemstone jhumkhas</h4>
+                                <p class="price">From Rs. 18.00 <span class="old-price">Rs. 50.00</span></p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Yellow</option>
+                                            <option>Brown</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="discount-badge">68%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=352"
+                                    alt="Gold earrings">
+                                <div class="new-jewelry-timer" data-date="Aug 05, 2026 09:15:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Drop gold earrings</h4>
+                                <p class="price">From Rs. 14.00 <span class="old-price">Rs. 44.00</span></p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Brown</option>
+                                            <option>Orange</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="discount-badge">56%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-41.jpg?v=1742444936&width=352"
+                                    alt="Chain bracelet">
+                                <div class="new-jewelry-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Gemstone chain bracelet</h4>
+                                <p class="price">From Rs. 17.00 <span class="old-price">Rs. 39.00</span></p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>6</option>
+                                            <option>6.5</option>
+                                            <option>7</option>
+                                            <option>7.5</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-36.jpg?v=1742444776&width=352"
+                                    alt="Diamond ring">
+                                <div class="new-jewelry-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Cluster diamond ring</h4>
+                                <p class="price">From Rs. 12.00</p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>20</option>
+                                            <option>21</option>
+                                            <option>22</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-36.jpg?v=1742444776&width=352"
+                                    alt="Diamond ring">
+                                <div class="new-jewelry-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Cluster diamond ring</h4>
+                                <p class="price">From Rs. 12.00</p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>20</option>
+                                            <option>21</option>
+                                            <option>22</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-31.jpg?v=1742444512&width=352"
+                                    alt="Diamond bangle">
+                                <div class="new-jewelry-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Flora diamond bangle</h4>
+                                <p class="price">From Rs. 28.00</p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>2-12</option>
+                                            <option>2-14</option>
+                                            <option>2-16</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="new-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-26.jpg?v=1742444221&width=352"
+                                    alt="Diamond ring">
+                                <div class="new-jewelry-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="jewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Glitter diamond ring</h4>
+                                <p class="price">From Rs. 10.00</p>
+                                <div class="new-jewelry-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>28</option>
+                                            <option>29</option>
+                                            <option>30</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="view-collection-wrap text-center mt-5">
+                <a href="#" class="view-collection-btn">VIEW COLLECTION</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="shine-section">
+        <div class="shine-container">
+            <div class="shine-left-wrap" style="background-image: url('imgs/jewelry-4-banner-3.webp');">
+                <div class="shine-content-box">
+                    <h2 class="shine-title">Unleash your inner shine</h2>
+                    <p class="shine-desc">It is a long established fact that a reader will be distracted by the
+                        readable content of a page when looking at its layout.</p>
+                    <a href="#" class="shine-btn theme-btn">SHOP NOW</a>
+                </div>
+            </div>
+
+            <div class="shine-right-wrap">
+                <div class="video-thumbnail-wrapper" id="openVideo">
+                    <img src="imgs/jewelry-4-video-banner.webp" alt="video-thumb" class="video-cover-img">
+                    <a href="https://cdn.shopify.com/videos/c/o/v/747375f4ce1e4946941f966c90baabbb.mp4"
+                        class="video-overlay-link"></a>
+                    <div class="play-btn-wrapper">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="Trending-products py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Trending products</h2>
+            </div>
+            <div class="swiper mySwiper4">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="Trending-jewelry-card">
+                            <div class="discount-badge">25%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-6.jpg?v=1742442751&width=352"
+                                    alt="Pearl earrings">
+                                <div class="trending-timer" data-date="May 20, 2026 23:59:59">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Simple Pearl earrings</h4>
+                                <p class="price">From Rs. 15.00 <span class="old-price">Rs. 20.00</span></p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Brown</option>
+                                            <option>Silver</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-26.jpg?v=1742444221&width=352"
+                                    alt="Diamond ring">
+                                <div class="trending-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Glitter diamond ring</h4>
+                                <p class="price">From Rs. 10.00</p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>28</option>
+                                            <option>29</option>
+                                            <option>30</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-21.jpg?v=1742443763&width=352"
+                                    alt="Diamond ring">
+                                <div class="trending-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Gold nose pin</h4>
+                                <p class="price">From Rs. 12.00</p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>beige</option>
+                                            <option>Brown</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="discount-badge">64%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-51.jpg?v=1742445540&width=352"
+                                    alt="Jhumkhas">
+                                <div class="trending-timer" data-date="July 10, 2026 18:30:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Gemstone jhumkhas</h4>
+                                <p class="price">From Rs. 18.00 <span class="old-price">Rs. 50.00</span></p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Yellow</option>
+                                            <option>Brown</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="discount-badge">56%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-41.jpg?v=1742444936&width=352"
+                                    alt="Chain bracelet">
+                                <div class="trending-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Gemstone chain bracelet</h4>
+                                <p class="price">From Rs. 17.00 <span class="old-price">Rs. 39.00</span></p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>6</option>
+                                            <option>6.5</option>
+                                            <option>7</option>
+                                            <option>7.5</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="discount-badge">68%</div>
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=352"
+                                    alt="Gold earrings">
+                                <div class="trending-timer" data-date="Aug 05, 2026 09:15:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trendingjewelry-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Drop gold earrings</h4>
+                                <p class="price">From Rs. 14.00 <span class="old-price">Rs. 44.00</span></p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>Gold</option>
+                                            <option>Brown</option>
+                                            <option>Orange</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="Tranding-jewelry-card">
+                            <div class="card-side-icons">
+                                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="icon-btn"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <div class="product-img-box">
+                                <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-36.jpg?v=1742444776&width=352"
+                                    alt="Diamond ring">
+                                <div class="trending-timer" data-date="Sep 25, 2026 00:00:00">
+                                    <div class="time-part"> <span class="days">00</span>
+                                        <p>DAY</p>
+                                    </div>
+                                    <div class="time-part"> <span class="hours">00</span>
+                                        <p>HRS</p>
+                                    </div>
+                                    <div class="time-part"> <span class="minutes">00</span>
+                                        <p>MIN</p>
+                                    </div>
+                                    <div class="time-part"> <span class="seconds">00</span>
+                                        <p>SEC</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="trending-info text-center">
+                                <p class="category-tag">JEWELRY</p>
+                                <h4 class="product-name">Cluster diamond ring</h4>
+                                <p class="price">From Rs. 12.00</p>
+                                <div class="trending-card-hover">
+                                    <div class="hover-controls-top">
+                                        <select class="variant-select">
+                                            <option>20</option>
+                                            <option>21</option>
+                                            <option>22</option>
+                                        </select>
+                                        <div class="plus-minus">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" value="1" readonly>
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-collection-wrap text-center mt-5">
+                <a href="#" class="view-collection-btn">VIEW COLLECTION</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Happy customer</h2>
+            </div>
+
+            <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-upper">
+                                <div class="star-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h4 class="rating-text">( 4.0 Reviews )</h4>
+                            </div>
+
+                            <p class="testimonial-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat.
+                            </p>
+
+                            <hr class="testimonial-divider">
+
+                            <div class="testimonial-lower">
+                                <div class="user-profile">
+                                    <img src="imgs/jewelry-testi-1.avif" alt="Crystal waston">
+                                    <div class="user-details">
+                                        <h3 class="user-name">Crystal waston</h3>
+                                        <h4 class="user-role">Jewelry designer</h4>
+                                    </div>
+                                </div>
+                                <div class="quote-icon">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-upper">
+                                <div class="star-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h4 class="rating-text">( 4.0 Reviews )</h4>
+                            </div>
+
+                            <p class="testimonial-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat.
+                            </p>
+
+                            <hr class="testimonial-divider">
+
+                            <div class="testimonial-lower">
+                                <div class="user-profile">
+                                    <img src="imgs/jewelry-testi-2.webp" alt="Brittany jones">
+                                    <div class="user-details">
+                                        <h3 class="user-name">Brittany jones</h3>
+                                        <h4 class="user-role">Jewelry designer</h4>
+                                    </div>
+                                </div>
+                                <div class="quote-icon">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-upper">
+                                <div class="star-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h4 class="rating-text">( 4.0 Reviews )</h4>
+                            </div>
+
+                            <p class="testimonial-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat.
+                            </p>
+
+                            <hr class="testimonial-divider">
+
+                            <div class="testimonial-lower">
+                                <div class="user-profile">
+                                    <img src="imgs/jewelry-testi-3.avif" alt="Kristen brown">
+                                    <div class="user-details">
+                                        <h3 class="user-name">Kristen brown</h3>
+                                        <h4 class="user-role">Company CEO</h4>
+                                    </div>
+                                </div>
+                                <div class="quote-icon">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-upper">
+                                <div class="star-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h4 class="rating-text">( 4.0 Reviews )</h4>
+                            </div>
+
+                            <p class="testimonial-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat.
+                            </p>
+
+                            <hr class="testimonial-divider">
+
+                            <div class="testimonial-lower">
+                                <div class="user-profile">
+                                    <img src="imgs/jewelry-testi-4.webp" alt="Michael smith">
+                                    <div class="user-details">
+                                        <h3 class="user-name">Michael smith</h3>
+                                        <h4 class="user-role">Customer</h4>
+                                    </div>
+                                </div>
+                                <div class="quote-icon">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="jewelry-news-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Jewelry News</h2>
+            </div>
+
+            <div class="swiper mySwiper5">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-8_1c3cdfa3-a7b1-4343-be06-30d5638e370b.jpg?v=1750223543&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">10, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-1_66fd95ae-8368-4800-8123-8c69f48dff27.jpg?v=1750223539&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-2_f99fac11-0d22-4081-94bc-cd2ec791c782.jpg?v=1750223483&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-3_5c484272-7a2f-456b-9197-f56b9189f283.jpg?v=1750223534&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-4_353fee00-faa9-421d-99bb-f4fe9cb5c1a2.jpg?v=1750223529&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-5_3cf647c3-7ce1-4f2c-bcc8-8289878be83c.jpg?v=1750223524&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-6_1e2f3da7-57c0-499e-94ee-6047231ac720.jpg?v=1750223520&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="news-item">
+                            <div class="news-img">
+                                <img src="//jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-7_923918ed-d386-45c3-85c2-ff31e2c4cdc5.jpg?v=1750223516&width=1080"
+                                    alt="News Image">
+                                <span class="icon">
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </span>
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-date">02, MAR 2025</h3>
+                                <h3 class="news-title">By Andrew johns</h3>
+                                <p class="news-description">
+                                    As part of our mission create space for women to express their sensuality without
+                                    shame fear or the patriarchal gaze ...
+                                </p>
+                                <button class="news-button">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="Watch-shop-reels-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Watch & Shop Reels</h2>
+            </div>
+
+            <div class="swiper mySwiper6">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/accac3e666ff4e5c9314443e6438ea3a/accac3e666ff4e5c9314443e6438ea3a.HD-1080p-4.8Mbps-44581059.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-56.jpg?v=1742445682&width=352">
+                                    </div>
+                                    <h6 class="reel-product-name">
+                                        Chic diamond ring
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 22.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/72e5b0f02511443c8a62a81b9024ddb9/72e5b0f02511443c8a62a81b9024ddb9.HD-1080p-3.3Mbps-44622574.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-52.jpg?v=1741668863&width=720">
+                                    </div>
+                                    <h6 class="reel-product-name">
+                                        Sherbi ring
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 26.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/7826750f43d941b28a3d57b2fd330864/7826750f43d941b28a3d57b2fd330864.HD-1080p-2.5Mbps-44713680.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-2.jpg?v=1741602620&width=720">
+                                    </div>
+                                    <h6 class="reel-product-name">
+                                        Sherbi ring
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 26.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/916ce2bac08d4c5c94bf6e154631eb8b/916ce2bac08d4c5c94bf6e154631eb8b.HD-1080p-7.2Mbps-44713017.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-47.jpg?v=1742445430&width=720">
+                                    </div>
+                                    <h6 class="reel-product-name">
+                                        Drop gold ring
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 14.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/d030285c343f4cbbbf4851801cf773e8/d030285c343f4cbbbf4851801cf773e8.HD-1080p-7.2Mbps-44713018.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-12.jpg?v=1741605562&width=720">
+                                    </div>
+                                    <h6 class="reel-product-name">
+                                        Flower pendant
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 22.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="watch-shop-reels-item">
+                            <div class="reels">
+                                <video autoplay loop muted playsinline class="bg-video">
+                                    <source
+                                        src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/ba3a4b4a570f4749a2bf30fd1aa1b96d/ba3a4b4a570f4749a2bf30fd1aa1b96d.HD-1080p-4.8Mbps-44622575.mp4?v=0"
+                                        type="video/mp4">
+                                </video>
+                                <div class="reels-info">
+                                    <div class="reels-content-img">
+                                        <img
+                                            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-2.jpg?v=1741602620&width=720">
+                                    </div>
+
+                                    <h6 class="reel-product-name">
+                                        Sherbi ring
+                                    </h6>
+                                    <h6 class="reels-product-price">
+                                        Rs. 26.00
+                                    </h6>
+                                </div>
+                                <div class="reels-add-to-cart">
+                                    <button class="reels-add-to-cart-btn">ADD TO CART</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <footer class="frist-footer">
+        <div class="container">
+            <ul class="footer-list">
+                <li class="logo-add-num-mail">
+                    <div class="logo">
+                        <img src="imgs/jewelry-4-logo.webp" alt="logo">
+                    </div>
+                    <div class="add">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>55 East 10th street, new york,
+                            <br>
+                            ny 10003, united states
+                        </h4>
+                    </div>
+                    <div class="num">
+                        <i class="fa-solid fa-phone"></i>
+                        <h4>+ (220) 123 456 7890</h4>
+                    </div>
+                    <div class="mail">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h4>demo123546@gmail.com</h4>
+                    </div>
+                </li>
+                <li class="info">
+                    <h2 class="head-info">Information</h2>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <a href="#" class="info-link">About us</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Contact us</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">faq's</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">News</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="privacy">
+                    <h2 class="head-info">Privacy & terms</h2>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <a href="#" class="info-link">Privacy Policy</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Refund Policy</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">shiping & return</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Terms & Conditions</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="category">
+                    <h2 class="head-info">Category</h2>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <a href="#" class="info-link">Rings</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Earrings</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Pendant</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Necklace</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Bracelets</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="visit-store">
+                    <h2 class="head-info">Visit store</h2>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <a href="#" class="info-link">Mon - sat : 10am - 11pm</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">Sun : 10am - 4pm</a>
+                        </li>
+                        <li class="info-item">
+                            <a href="#" class="info-link">7days a week</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="Footer-content">
+                <ul class="social-media-list">
+                    <li class="social-media-item">
+                        <a href="#" class="social-media-link">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                    <li class="social-media-item">
+                        <a href="#" class="social-media-link">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </li>
+                    <li class="social-media-item">
+                        <a href="#" class="social-media-link">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+                    <li class="social-media-item">
+                        <a href="#" class="social-media-link">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                    <li class="social-media-item">
+                        <a href="#" class="social-media-link">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+                    </li>
+                </ul>
+                <div class="footer-text">
+                    <p>Subscribe and get 15% discount.</p>
+                    <div class="footer-input">
+                        <input type="email" placeholder="Enter your email">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="second-footer">
+        <div class="container">
+            <div class="footer-bootom">
+                <p>Copyright © 2026 by spacingtech</p>
+                <div class="payment-methods">
+                    <img src="imgs/payment.avif" alt="payment-methods">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="Java.js"></script>
+</body>
+
+</html>
